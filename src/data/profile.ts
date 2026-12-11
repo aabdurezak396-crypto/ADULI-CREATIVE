@@ -82,8 +82,8 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     id: 'snapchat',
     icon: 'snapchat',
     platform: 'Snapchat',
-    handle: '@adulii67',
-    url: 'https://snapchat.com/add/adulii67',
+    handle: '@adulii_67',
+    url: 'https://snapchat.com/add/adulii_67',
     ariaLabel: 'Open Snapchat profile',
   },
 ];

@@ -36,8 +36,8 @@ test('social links combine both TikTok accounts under one TikTok button', () => 
   assert.equal(byId.telegram.url, 'https://t.me/official_adulii');
   assert.equal(byId.telegram.handle, '@official_adulii');
 
-  assert.equal(byId.snapchat.url, 'https://snapchat.com/add/adulii67');
-  assert.equal(byId.snapchat.handle, '@adulii67');
+  assert.equal(byId.snapchat.url, 'https://snapchat.com/add/adulii_67');
+  assert.equal(byId.snapchat.handle, '@adulii_67');
 
   assert.equal(byId.tiktok.platform, 'TikTok');
   assert.equal(byId.tiktok.subAccounts?.length, 2);

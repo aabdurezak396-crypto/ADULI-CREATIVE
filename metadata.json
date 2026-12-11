@@ -1,0 +1,6 @@
+{
+  "name": "KHALID'S VESION — Creative Digital Identity",
+  "description": "Interactive single-page digital business card for Khalid — Camera Operator & Video Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

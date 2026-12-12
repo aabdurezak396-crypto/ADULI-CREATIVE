@@ -44,9 +44,9 @@ test('social links combine both TikTok accounts under one TikTok button', () => 
   assert.equal(byId.tiktok.subAccounts?.[0].label, '@aduli.creative');
   assert.equal(byId.tiktok.subAccounts?.[0].url, 'https://www.tiktok.com/@aduli.creative');
   assert.equal(byId.tiktok.subAccounts?.[0].handle, '@aduli.creative');
-  assert.equal(byId.tiktok.subAccounts?.[1].label, '@adu_lii_');
-  assert.equal(byId.tiktok.subAccounts?.[1].url, 'https://www.tiktok.com/@adu_lii_');
-  assert.equal(byId.tiktok.subAccounts?.[1].handle, '@adu_lii_');
+  assert.equal(byId.tiktok.subAccounts?.[1].label, '@adu_lii');
+  assert.equal(byId.tiktok.subAccounts?.[1].url, 'https://www.tiktok.com/@adu_lii');
+  assert.equal(byId.tiktok.subAccounts?.[1].handle, '@adu_lii');
 });
 
 test('contact href formatter and vCard output exclude email and include all URLs', () => {
@@ -55,7 +55,7 @@ test('contact href formatter and vCard output exclude email and include all URLs
   const urls = getSocialUrls();
   assert.equal(urls.length, 6);
   assert.ok(urls.includes('https://www.tiktok.com/@aduli.creative'));
-  assert.ok(urls.includes('https://www.tiktok.com/@adu_lii_'));
+  assert.ok(urls.includes('https://www.tiktok.com/@adu_lii'));
 
   const vcard = getKhalidVCard();
   assert.ok(vcard.startsWith('BEGIN:VCARD\r\nVERSION:3.0\r\n'));
